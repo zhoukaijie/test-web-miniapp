@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web & Miniapp Test"
+  short_description: "Automate UI tests and fixtures"
+  default_prompt: "Use $test-web-miniapp to infer test data and add automated tests for this Web or mini program project."
